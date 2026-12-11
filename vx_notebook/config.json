@@ -1,0 +1,16 @@
+{
+  "assetsFolder": "vx_assets",
+  "autoSyncEnabled": true,
+  "description": "",
+  "encryptionInitialized": false,
+  "id": "aa8ebf15-5669-4315-9618-144617c7070d",
+  "ignored": [],
+  "metadata": {},
+  "name": "notas (gh:iacchus/notas, public)",
+  "recycleBinFolder": "vx_notebook/recycle_bin",
+  "syncBackend": "",
+  "syncEnabled": false,
+  "syncRemoteUrl": "",
+  "tags": [],
+  "tagsModifiedUtc": 0
+}
